@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DSA-With-CSharp-Array.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fe5da35be910275d73410620510211306420a077")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b642fdabdcf655369be86358f3921b83778bb769")]
 [assembly: System.Reflection.AssemblyProductAttribute("DSA-With-CSharp-Array.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DSA-With-CSharp-Array.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
