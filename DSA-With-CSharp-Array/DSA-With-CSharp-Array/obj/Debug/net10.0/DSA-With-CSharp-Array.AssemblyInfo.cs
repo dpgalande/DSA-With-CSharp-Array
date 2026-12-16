@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DSA-With-CSharp-Array")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+deb19bf674dad77c41258068e1da7add1db56b14")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fe5da35be910275d73410620510211306420a077")]
 [assembly: System.Reflection.AssemblyProductAttribute("DSA-With-CSharp-Array")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DSA-With-CSharp-Array")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
