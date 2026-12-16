@@ -1,0 +1,17 @@
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\bin\Debug\net10.0\DSA-With-CSharp-Array.exe
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\bin\Debug\net10.0\DSA-With-CSharp-Array.deps.json
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\bin\Debug\net10.0\DSA-With-CSharp-Array.runtimeconfig.json
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\bin\Debug\net10.0\DSA-With-CSharp-Array.runtimeconfig.dev.json
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\bin\Debug\net10.0\DSA-With-CSharp-Array.dll
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\bin\Debug\net10.0\DSA-With-CSharp-Array.pdb
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\obj\Debug\net10.0\DSA-With-CSharp-Array.GeneratedMSBuildEditorConfig.editorconfig
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\obj\Debug\net10.0\DSA-With-CSharp-Array.AssemblyInfoInputs.cache
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\obj\Debug\net10.0\DSA-With-CSharp-Array.AssemblyInfo.cs
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\obj\Debug\net10.0\DSA-With-CSharp-Array.csproj.CoreCompileInputs.cache
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\obj\Debug\net10.0\DSA-With-CSharp-Array.sourcelink.json
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\obj\Debug\net10.0\DSA-With-CSharp-Array.dll
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\obj\Debug\net10.0\refint\DSA-With-CSharp-Array.dll
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\obj\Debug\net10.0\DSA-With-CSharp-Array.pdb
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\obj\Debug\net10.0\DSA-With-CSharp-Array.genruntimeconfig.cache
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\obj\Debug\net10.0\ref\DSA-With-CSharp-Array.dll
+D:\Knowledge\DSA\DSA-With-CSharp-Array\DSA-With-CSharp-Array\obj\Debug\net10.0\DSA-With.73C37374.Up2Date
